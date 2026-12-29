@@ -1,0 +1,19 @@
+# Phase 1: embedding test
+chromadb
+numpy
+
+# Uncomment each group when you reach that phase.
+
+# Phase 2: RAG on a text file, then a normal PDF
+# (also install the Ollama Windows program)
+# ollama
+# pymupdf
+
+# Phase 3: OCR
+# (also install the Tesseract Windows program)
+# pytesseract
+# pillow
+# opencv-python
+
+# Phase 5: web page
+# streamlit
