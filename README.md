@@ -4,7 +4,7 @@ Ask questions about scanned documents and get answers with the page number they 
 
 ScanSage is a small OCR + RAG project that I'm building to learn how both work. It is designed to run on a laptop with free tools and no GPU.
 
-> **Status:** work in progress. I'm on Phase 1, so the full app doesn't work yet.
+> **Status:** work in progress.
 
 ## How it will work
 
